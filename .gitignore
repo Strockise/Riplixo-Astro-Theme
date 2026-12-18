@@ -1,0 +1,8 @@
+# Source material, not part of the theme
+/Template/
+/CMS/
+/SKILL.md
+
+# OS / editor
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PrivacyPolicy from '../components/sections/privacy/PrivacyPolicy.astro';
+import Policy from '../components/sections/privacy/Policy.astro';
+import Cta from '../components/sections/shared/Cta.astro';
+---
+
+<BaseLayout
+  title="Privacy Policy"
+  page="privacy"
+  description="Read the Riplixo privacy policy: what we collect when you open a business account, how we use and protect it, who we share it with and your privacy rights."
+>
+  <PrivacyPolicy />
+  <Policy />
+  <Cta />
+</BaseLayout>

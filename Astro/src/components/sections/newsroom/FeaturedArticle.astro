@@ -1,0 +1,20 @@
+---
+import FeaturedArticleCard from '../../cms/FeaturedArticleCard.astro';
+import { getFeaturedArticle } from '../../../lib/strapi';
+
+const featured = await getFeaturedArticle();
+const items = featured ? [featured] : [];
+---
+
+<section aria-label="Featured article" class="section_newsroom-feat">
+  <div reveal-anim-1="" class="newsroom-container">
+    <div class="w-dyn-list">
+      <div role="list" class="w-dyn-items">
+        {items.map((article) => <FeaturedArticleCard article={article} />)}
+      </div>
+      {items.length === 0 && (<div class="w-dyn-empty">
+        <div>No items found.</div>
+      </div>)}
+    </div>
+  </div>
+</section>

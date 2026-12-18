@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AboutUs from '../components/sections/about/AboutUs.astro';
+import OurStory from '../components/sections/about/OurStory.astro';
+import OurValues from '../components/sections/about/OurValues.astro';
+import Leadership from '../components/sections/about/Leadership.astro';
+import Investors from '../components/sections/about/Investors.astro';
+import Careers from '../components/sections/about/Careers.astro';
+import Cta from '../components/sections/shared/Cta.astro';
+---
+
+<BaseLayout
+  title="About"
+  page="about"
+  description="Riplixo gives independent businesses the treasury, payments and spend tools big companies take for granted. Meet the team, our values and open roles today."
+>
+  <AboutUs />
+  <OurStory />
+  <OurValues />
+  <Leadership />
+  <Investors />
+  <Careers />
+  <Cta />
+  <Fragment slot="after">
+    <div class="lottie-runtime" data-w-id="fec473b0-9290-64e8-b382-1b833ecf7cb8" data-animation-type="lottie" data-src="/documents/home-ix-hub-rings.json" data-loop="1" data-direction="1" data-autoplay="1" data-is-ix2-target="0" data-renderer="svg" data-default-duration="0" data-duration="0" data-loading="lazy"></div>
+  </Fragment>
+</BaseLayout>

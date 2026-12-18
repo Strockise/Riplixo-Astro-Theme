@@ -1,0 +1,48 @@
+---
+/**
+ * Article page, one per published Strapi article: /article/[slug].
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleHero from '../../components/sections/article/ArticleHero.astro';
+import ArticleBody from '../../components/sections/article/ArticleBody.astro';
+import RelatedArticles from '../../components/sections/article/RelatedArticles.astro';
+import Cta from '../../components/sections/shared/Cta.astro';
+import { getArticles, getRelatedArticles, type Article } from '../../lib/strapi';
+
+export async function getStaticPaths() {
+  const articles = await getArticles();
+  return articles.map((article) => ({ params: { slug: article.slug }, props: { article } }));
+}
+
+interface Props {
+  article: Article;
+}
+
+const { article } = Astro.props;
+const related = await getRelatedArticles(article);
+const image = article.mainImage?.url;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: article.title,
+  description: article.summary ?? undefined,
+  datePublished: article.publishDate,
+  image: image && Astro.site ? new URL(image, Astro.site).href : image,
+  author: article.author ? { '@type': 'Person', name: article.author.name } : undefined,
+};
+---
+
+<BaseLayout
+  title={article.title}
+  description={article.summary ?? undefined}
+  image={image}
+  page="article"
+  mainId
+  ogType="article"
+  jsonLd={jsonLd}
+>
+  <ArticleHero article={article} />
+  <ArticleBody article={article} />
+  <RelatedArticles items={related} />
+  <Cta />
+</BaseLayout>

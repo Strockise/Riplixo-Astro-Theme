@@ -1,0 +1,41 @@
+---
+import ArticleCard from '../../cms/ArticleCard.astro';
+import type { Article } from '../../../lib/strapi';
+
+interface Props {
+  items: Article[];
+}
+
+const { items } = Astro.props;
+---
+
+<section aria-label="Related articles" class="section_newsroom-list">
+  <div class="newsroom-container">
+    <div class="treasury-sec-head">
+      <div>
+        <p reveal-anim-1="" class="eyebrow is-head">Related</p>
+        <h2 reveal-anim-1="" class="heading-style-2 text-gradient">More from the newsroom</h2>
+      </div>
+      <a href="/newsroom" class="button is-ghost w-inline-block">
+        <div class="button-text-mask">
+          <div class="button-text">All articles</div>
+          <div aria-hidden="true" class="button-text is-hover">All articles</div>
+        </div>
+        <div aria-hidden="true" class="button-icon">
+          <div class="button-icon-embed w-embed"><svg viewbox="0 0 24 24" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17L17 7"></path>
+              <path d="M8.5 7H17v8.5"></path>
+            </svg></div>
+        </div>
+      </a>
+    </div>
+    <div class="w-dyn-list">
+      <div role="list" class="newsroom-grid w-dyn-items">
+        {items.map((article) => <ArticleCard article={article} imageWidth={1600} imageHeight={914} />)}
+      </div>
+      {items.length === 0 && (<div class="w-dyn-empty">
+        <div>No items found.</div>
+      </div>)}
+    </div>
+  </div>
+</section>

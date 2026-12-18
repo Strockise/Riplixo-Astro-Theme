@@ -1,0 +1,41 @@
+---
+import { renderBlocks } from '../../../lib/blocks';
+import type { Article } from '../../../lib/strapi';
+
+interface Props {
+  article: Article;
+}
+
+const { article } = Astro.props;
+---
+
+<section aria-label="Article body" class="section_article-body">
+  <div reveal-anim-1="" class="article-body">
+    <p class="article-lede">{article.lede}</p>
+    <div class="article-rich w-richtext" set:html={renderBlocks(article.body)} />
+    <div class="article-divider"></div>
+    <div class="article-share">
+      <div>Share this article</div>
+      <div class="article-share-links">
+        <a aria-label="Share on X" href="https://x.com" target="_blank" class="article-share-link w-inline-block">
+          <div class="w-embed"><svg width="17" height="17" viewbox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M3 21L10.5484 13.4516M21 3L13.4516 10.5484M13.4516 10.5484L8 3H3L10.5484 13.4516M13.4516 10.5484L21 21H16L10.5484 13.4516" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+            </svg></div>
+        </a>
+        <a href="/contact" class="button is-outline w-inline-block">
+          <div class="button-text-mask">
+            <div class="button-text">Book a demo</div>
+            <div aria-hidden="true" class="button-text is-hover">Book a demo</div>
+          </div>
+        </a>
+      </div>
+    </div>
+    <div class="article-author"><img src={article.author?.photo?.url} loading="lazy" width="600" height="750" alt={article.author?.name ?? ""} class="article-author-avatar">
+      <div>
+        <div class="article-author-name">{article.author?.name}</div>
+        <div class="article-author-role">{article.author?.role}</div>
+        <p class="article-author-bio">{article.author?.bio}</p>
+      </div>
+    </div>
+  </div>
+</section>

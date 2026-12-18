@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Contact from '../components/sections/contact/Contact.astro';
+import Offices from '../components/sections/contact/Offices.astro';
+import TreasuryFaq from '../components/sections/contact/TreasuryFaq.astro';
+import Cta from '../components/sections/shared/Cta.astro';
+---
+
+<BaseLayout
+  title="Contact"
+  page="contact"
+  description="Talk to a human at Riplixo about accounts, pricing or partnerships. Pick a channel, send a message or visit our Brooklyn, Lisbon and Toronto offices today."
+  mainId
+>
+  <Contact />
+  <Offices />
+  <TreasuryFaq />
+  <Cta />
+  <Fragment slot="after">
+    <div class="lottie-runtime" data-w-id="b1bf7fdb-a112-2db3-56fe-ffb2cb20682f" data-animation-type="lottie" data-src="/documents/home-ix-hub-rings.json" data-loop="1" data-direction="1" data-autoplay="1" data-is-ix2-target="0" data-renderer="svg" data-default-duration="0" data-duration="0" data-loading="lazy"></div>
+  </Fragment>
+</BaseLayout>

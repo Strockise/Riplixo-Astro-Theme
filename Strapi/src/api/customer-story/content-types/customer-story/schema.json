@@ -1,0 +1,32 @@
+{
+  "kind": "collectionType",
+  "collectionName": "customer_stories",
+  "info": {
+    "singularName": "customer-story",
+    "pluralName": "customer-stories",
+    "displayName": "Customer Story",
+    "description": "Customer stories: the customers page grid and /customer-story/[slug]."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "slug": { "type": "uid", "targetField": "companyName", "required": true },
+    "companyName": { "type": "string", "required": true },
+    "cardTitle": { "type": "string" },
+    "summary": { "type": "text" },
+    "mainImage": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "industry": { "type": "string" },
+    "industryDetail": { "type": "string" },
+    "teamSize": { "type": "string" },
+    "location": { "type": "string" },
+    "headquarters": { "type": "string" },
+    "customerSince": { "type": "string" },
+    "highlightValue": { "type": "string" },
+    "highlightLabel": { "type": "string" },
+    "stats": { "type": "component", "repeatable": true, "component": "story.stat", "max": 3 },
+    "body": { "type": "blocks" },
+    "sortOrder": { "type": "integer", "default": 0 }
+  }
+}

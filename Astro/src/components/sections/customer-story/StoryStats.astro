@@ -1,0 +1,27 @@
+---
+import type { CustomerStory } from '../../../lib/strapi';
+
+interface Props {
+  story: CustomerStory;
+}
+
+/** The three key numbers (Stats component, in order). */
+const stats = Astro.props.story.stats ?? [];
+---
+
+<section class="section_treasury-stats is-compact">
+  <div class="treasury-stat-row is-three">
+    <div reveal-anim-1="" class="treasury-stat">
+      <div class="treasury-stat-number">{stats[0]?.value}</div>
+      <div class="treasury-stat-label">{stats[0]?.label}</div>
+    </div>
+    <div reveal-anim-2="" class="treasury-stat">
+      <div class="treasury-stat-number">{stats[1]?.value}</div>
+      <div class="treasury-stat-label">{stats[1]?.label}</div>
+    </div>
+    <div reveal-anim-3="" class="treasury-stat">
+      <div class="treasury-stat-number">{stats[2]?.value}</div>
+      <div class="treasury-stat-label">{stats[2]?.label}</div>
+    </div>
+  </div>
+</section>

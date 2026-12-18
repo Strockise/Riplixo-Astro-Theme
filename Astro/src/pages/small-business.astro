@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ForSmallBusiness from '../components/sections/small-business/ForSmallBusiness.astro';
+import Customers from '../components/sections/small-business/Customers.astro';
+import HowItHelps from '../components/sections/small-business/HowItHelps.astro';
+import Results from '../components/sections/small-business/Results.astro';
+import FAQs from '../components/sections/small-business/FAQs.astro';
+import CustomerStory from '../components/sections/small-business/CustomerStory.astro';
+import Cta from '../components/sections/shared/Cta.astro';
+---
+
+<BaseLayout
+  title="Small Business"
+  page="smallBusiness"
+  description="Riplixo gives small businesses one account to pay bills, issue cards and earn yield on idle cash, with no monthly fees. Open an account in about ten minutes."
+>
+  <ForSmallBusiness />
+  <Customers />
+  <HowItHelps />
+  <Results />
+  <FAQs />
+  <CustomerStory />
+  <Cta />
+</BaseLayout>

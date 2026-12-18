@@ -1,0 +1,49 @@
+---
+/** The large featured article card at the top of the newsroom. */
+import { articleUrl, formatDate, type Article } from '../../lib/strapi';
+
+interface Props {
+  article: Article;
+}
+
+const { article } = Astro.props;
+const url = articleUrl(article);
+---
+
+<div role="listitem" class="w-dyn-item">
+  <div page-load-4="" class="newsroom-feat">
+    <a aria-label="newsroom-feat-link" href={url} class="newsroom-feat-link w-inline-block"><img src={article.mainImage?.url} loading="lazy" width="1800" height="2250" alt={article.mainImage?.alternativeText ?? ""} aria-label="newsroom-feat-img" class="newsroom-feat-img">
+      <div class="newsroom-feat-shade"></div>
+    </a>
+    <div class="newsroom-feat-top">
+      <div class="newsroom-chip">
+        <div class="newsroom-chip-dot"></div>
+        <div>Featured ·</div>
+        <div>{article.category}</div>
+      </div>
+      <div class="newsroom-feat-go">
+        <div class="newsroom-icon w-embed"><svg width="100%" height="100%" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17L17 7"></path>
+            <path d="M8.5 7H17v8.5"></path>
+          </svg></div>
+      </div>
+    </div>
+    <div class="newsroom-feat-bot">
+      <div class="newsroom-meta is-light">
+        <div>{formatDate(article.publishDate)}</div>
+        <div class="newsroom-meta-dot"></div>
+        <div>{article.readTime}</div>
+      </div>
+      <a aria-label="newsroom-title-link" href={url} class="newsroom-title-link w-inline-block">
+        <h2 aria-label="newsroom-feat-title" class="newsroom-feat-title">{article.title}</h2>
+      </a>
+      <p class="newsroom-feat-text">{article.summary}</p>
+      <div class="newsroom-who"><img src={article.author?.photo?.url} loading="lazy" width="96" height="96" alt={article.author?.name ?? ""} class="newsroom-who-avatar">
+        <div>
+          <div class="newsroom-who-name">{article.author?.name}</div>
+          <div class="newsroom-who-role">{article.author?.role}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

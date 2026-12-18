@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SmartCards from '../components/sections/smart-cards/SmartCards.astro';
+import TreasuryStats from '../components/sections/smart-cards/TreasuryStats.astro';
+import TreasuryFeatures from '../components/sections/smart-cards/TreasuryFeatures.astro';
+import TreasuryGrid from '../components/sections/smart-cards/TreasuryGrid.astro';
+import TreasuryFaq from '../components/sections/smart-cards/TreasuryFaq.astro';
+import TreasuryMore from '../components/sections/smart-cards/TreasuryMore.astro';
+import Cta from '../components/sections/shared/Cta.astro';
+---
+
+<BaseLayout
+  title="Smart Cards"
+  page="smartCards"
+  description="Riplixo smart cards give every teammate a limit, collect receipts by text and code every purchase automatically, so month-end close takes days instead of weeks."
+  mainId
+>
+  <SmartCards />
+  <TreasuryStats />
+  <TreasuryFeatures />
+  <TreasuryGrid />
+  <TreasuryFaq />
+  <TreasuryMore />
+  <Cta />
+</BaseLayout>

@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_story_stats",
+  "info": {
+    "displayName": "Stat",
+    "icon": "chartBubble",
+    "description": "A key number on a customer story page (value + label)."
+  },
+  "options": {},
+  "attributes": {
+    "value": { "type": "string", "required": true },
+    "label": { "type": "string" }
+  }
+}

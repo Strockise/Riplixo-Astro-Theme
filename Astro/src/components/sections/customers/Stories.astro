@@ -1,0 +1,24 @@
+---
+import CustomerCard from '../../cms/CustomerCard.astro';
+import { getCustomerStories } from '../../../lib/strapi';
+
+const items = await getCustomerStories();
+---
+
+<section id="stories" class="section_treasury-grid">
+  <div class="treasury-sec-head">
+    <div>
+      <div reveal-anim-1="" class="eyebrow is-head">Customer stories</div>
+      <h2 reveal-anim-2="" class="heading-style-2 text-gradient">Real teams, real numbers</h2>
+    </div>
+    <p reveal-anim-3="" class="treasury-sec-lead">Six businesses, six ways to stop chasing cash and start running the company.</p>
+  </div>
+  <div class="w-dyn-list">
+    <div role="list" class="customers-grid w-dyn-items">
+      {items.map((story) => <CustomerCard story={story} />)}
+    </div>
+    {items.length === 0 && (<div class="w-dyn-empty">
+      <div>No items found.</div>
+    </div>)}
+  </div>
+</section>

@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Pricing from '../components/sections/pricing/Pricing.astro';
+import Plans from '../components/sections/pricing/Plans.astro';
+import Compare from '../components/sections/pricing/Compare.astro';
+import Quote from '../components/sections/pricing/Quote.astro';
+import Faq from '../components/sections/pricing/Faq.astro';
+import Cta from '../components/sections/shared/Cta.astro';
+---
+
+<BaseLayout
+  title="Pricing"
+  page="pricing"
+  description="Simple Riplixo plans: free Essentials for banking and treasury, Growth for bill pay automation and Scale for multi-entity finance. Compare every feature."
+  mainId
+>
+  <Pricing />
+  <Plans />
+  <Compare />
+  <Quote />
+  <Faq />
+  <Cta />
+</BaseLayout>

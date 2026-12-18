@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Newsroom from '../components/sections/newsroom/Newsroom.astro';
+import FeaturedArticle from '../components/sections/newsroom/FeaturedArticle.astro';
+import AllArticles from '../components/sections/newsroom/AllArticles.astro';
+import PressRoom from '../components/sections/newsroom/PressRoom.astro';
+import Cta from '../components/sections/shared/Cta.astro';
+---
+
+<BaseLayout
+  title="Newsroom"
+  page="newsroom"
+  description="Riplixo newsroom: company news, product launches and plain-English guides on cash, bills and treasury for growing small businesses, plus our press kit."
+  mainId
+>
+  <Newsroom />
+  <FeaturedArticle />
+  <AllArticles />
+  <PressRoom />
+  <Cta />
+</BaseLayout>

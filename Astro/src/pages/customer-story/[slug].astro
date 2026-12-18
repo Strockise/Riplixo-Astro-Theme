@@ -1,0 +1,39 @@
+---
+/**
+ * Customer story page, one per published Strapi customer story: /customer-story/[slug].
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import StoryHero from '../../components/sections/customer-story/StoryHero.astro';
+import StoryStats from '../../components/sections/customer-story/StoryStats.astro';
+import StoryBody from '../../components/sections/customer-story/StoryBody.astro';
+import MoreStories from '../../components/sections/customer-story/MoreStories.astro';
+import Cta from '../../components/sections/shared/Cta.astro';
+import { getCustomerStories, getMoreStories, type CustomerStory } from '../../lib/strapi';
+
+export async function getStaticPaths() {
+  const stories = await getCustomerStories();
+  return stories.map((story) => ({ params: { slug: story.slug }, props: { story } }));
+}
+
+interface Props {
+  story: CustomerStory;
+}
+
+const { story } = Astro.props;
+const more = await getMoreStories(story);
+---
+
+<BaseLayout
+  title={story.title}
+  description={story.summary ?? undefined}
+  image={story.mainImage?.url}
+  page="customerStory"
+  mainId
+  ogType="article"
+>
+  <StoryHero story={story} />
+  <StoryStats story={story} />
+  <StoryBody story={story} />
+  <MoreStories items={more} />
+  <Cta />
+</BaseLayout>

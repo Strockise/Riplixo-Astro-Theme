@@ -1,0 +1,135 @@
+---
+/**
+ * Site footer: brand, social links, link columns, newsletter form and legal links.
+ */
+import { isCurrent as matches } from '../config/site';
+
+interface Props {
+  /** Interaction page id of the current page (forms report it to the runtime). */
+  pageId: string;
+}
+
+const { pageId } = Astro.props;
+const isCurrent = (href: string) => matches(Astro.url.pathname, href);
+---
+
+<footer class="footer">
+  <div class="container-main">
+    <div class="footer-brand">
+      <div class="footer-brand-left">
+        <a aria-label="Riplixo home" href="/" class:list={['footer-logo w-inline-block', { 'w--current': isCurrent('/') }]} aria-current={isCurrent('/') ? 'page' : undefined}><img src="/images/riplixo-logo-light.svg" loading="lazy" width="125" height="32" alt="Riplixo" class="footer-logo-image"></a>
+        <p class="footer-tagline">The operating account for growing businesses.</p>
+      </div>
+      <div class="footer-socials">
+        <a aria-label="Facebook" href="https://www.facebook.com" target="_blank" class="footer-social-link w-inline-block">
+          <div class="footer-social-icon w-embed"><svg viewbox="0 0 24 24" width="100%" height="100%" fill="none" aria-hidden="true">
+              <path d="M2.5 12C2.5 7.52166 2.5 5.28249 3.89124 3.89124C5.28249 2.5 7.52166 2.5 12 2.5C16.4783 2.5 18.7175 2.5 20.1088 3.89124C21.5 5.28249 21.5 7.52166 21.5 12C21.5 16.4783 21.5 18.7175 20.1088 20.1088C18.7175 21.5 16.4783 21.5 12 21.5C7.52166 21.5 5.28249 21.5 3.89124 20.1088C2.5 18.7175 2.5 16.4783 2.5 12Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"></path>
+              <path d="M16.9265 8.02637H13.9816C12.9378 8.02637 12.0894 8.86847 12.0817 9.91229L11.9964 21.4268M10.082 14.0017H14.8847" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+            </svg></div>
+        </a>
+        <a aria-label="X" href="https://x.com" target="_blank" class="footer-social-link w-inline-block">
+          <div class="footer-social-icon w-embed"><svg viewbox="0 0 24 24" width="100%" height="100%" fill="none" aria-hidden="true">
+              <path d="M3 21L10.5484 13.4516M21 3L13.4516 10.5484M13.4516 10.5484L8 3H3L10.5484 13.4516M13.4516 10.5484L21 21H16L10.5484 13.4516" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+            </svg></div>
+        </a>
+        <a aria-label="Instagram" href="https://www.instagram.com" target="_blank" class="footer-social-link w-inline-block">
+          <div class="footer-social-icon w-embed"><svg viewbox="0 0 24 24" width="100%" height="100%" fill="none" aria-hidden="true">
+              <path d="M3 12C3 7.75736 3 5.63604 4.31802 4.31802C5.63604 3 7.75736 3 12 3C16.2426 3 18.364 3 19.682 4.31802C21 5.63604 21 7.75736 21 12C21 16.2426 21 18.364 19.682 19.682C18.364 21 16.2426 21 12 21C7.75736 21 5.63604 21 4.31802 19.682C3 18.364 3 16.2426 3 12Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+              <path d="M16 12C16 14.2091 14.2091 16 12 16C9.79086 16 8 14.2091 8 12C8 9.79086 9.79086 8 12 8C14.2091 8 16 9.79086 16 12Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+              <path d="M17.3748 6.75024H17.2498M17.4998 6.75024C17.4998 6.88832 17.3878 7.00024 17.2498 7.00024C17.1117 7.00024 16.9998 6.88832 16.9998 6.75024C16.9998 6.61217 17.1117 6.50024 17.2498 6.50024C17.3878 6.50024 17.4998 6.61217 17.4998 6.75024Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+            </svg></div>
+        </a>
+        <a aria-label="LinkedIn" href="https://www.linkedin.com" target="_blank" class="footer-social-link w-inline-block">
+          <div class="footer-social-icon w-embed"><svg viewbox="0 0 24 24" width="100%" height="100%" fill="none" aria-hidden="true">
+              <path d="M7 10V17" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+              <path d="M11 13V17M11 13C11 11.3431 12.3431 10 14 10C15.6569 10 17 11.3431 17 13V17M11 13V10" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+              <path d="M7.125 6.75H7M7.25 6.75C7.25 6.88807 7.13807 7 7 7C6.86193 7 6.75 6.88807 6.75 6.75C6.75 6.61193 6.86193 6.5 7 6.5C7.13807 6.5 7.25 6.61193 7.25 6.75Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+              <path d="M3 12C3 7.75736 3 5.63604 4.31802 4.31802C5.63604 3 7.75736 3 12 3C16.2426 3 18.364 3 19.682 4.31802C21 5.63604 21 7.75736 21 12C21 16.2426 21 18.364 19.682 19.682C18.364 21 16.2426 21 12 21C7.75736 21 5.63604 21 4.31802 19.682C3 18.364 3 16.2426 3 12Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+            </svg></div>
+        </a>
+      </div>
+    </div>
+    <div class="footer-grid">
+      <div class="footer-column">
+        <h3 class="footer-title">Products</h3>
+        <ul role="list" class="footer-list">
+          <li class="footer-list-item">
+            <a href="/treasury" class:list={['footer-link', { 'w--current': isCurrent('/treasury') }]} aria-current={isCurrent('/treasury') ? 'page' : undefined}>Treasury</a>
+          </li>
+          <li class="footer-list-item">
+            <a href="/bill-pay" class:list={['footer-link', { 'w--current': isCurrent('/bill-pay') }]} aria-current={isCurrent('/bill-pay') ? 'page' : undefined}>Bill pay</a>
+          </li>
+          <li class="footer-list-item">
+            <a href="/smart-cards" class:list={['footer-link', { 'w--current': isCurrent('/smart-cards') }]} aria-current={isCurrent('/smart-cards') ? 'page' : undefined}>Smart cards</a>
+          </li>
+          <li class="footer-list-item">
+            <a href="/treasury" class:list={['footer-link', { 'w--current': isCurrent('/treasury') }]} aria-current={isCurrent('/treasury') ? 'page' : undefined}>Global payouts</a>
+          </li>
+          <li class="footer-list-item">
+            <a href="/pricing" class:list={['footer-link', { 'w--current': isCurrent('/pricing') }]} aria-current={isCurrent('/pricing') ? 'page' : undefined}>Pricing</a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3 class="footer-title">Company</h3>
+        <ul role="list" class="footer-list">
+          <li class="footer-list-item">
+            <a href="/about" class:list={['footer-link', { 'w--current': isCurrent('/about') }]} aria-current={isCurrent('/about') ? 'page' : undefined}>About us</a>
+          </li>
+          <li class="footer-list-item">
+            <a href="/customers" class:list={['footer-link', { 'w--current': isCurrent('/customers') }]} aria-current={isCurrent('/customers') ? 'page' : undefined}>Customers</a>
+          </li>
+          <li class="footer-list-item">
+            <a href="/newsroom" class:list={['footer-link', { 'w--current': isCurrent('/newsroom') }]} aria-current={isCurrent('/newsroom') ? 'page' : undefined}>Newsroom</a>
+          </li>
+          <li class="footer-list-item">
+            <a href="/about" class:list={['footer-link', { 'w--current': isCurrent('/about') }]} aria-current={isCurrent('/about') ? 'page' : undefined}>Careers</a>
+          </li>
+          <li class="footer-list-item">
+            <a href="/contact" class:list={['footer-link', { 'w--current': isCurrent('/contact') }]} aria-current={isCurrent('/contact') ? 'page' : undefined}>Contact</a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3 class="footer-title">Solutions</h3>
+        <ul role="list" class="footer-list">
+          <li class="footer-list-item">
+            <a href="/small-business" class:list={['footer-link', { 'w--current': isCurrent('/small-business') }]} aria-current={isCurrent('/small-business') ? 'page' : undefined}>For small business</a>
+          </li>
+          <li class="footer-list-item">
+            <a href="/small-business" class:list={['footer-link', { 'w--current': isCurrent('/small-business') }]} aria-current={isCurrent('/small-business') ? 'page' : undefined}>For multi-entity</a>
+          </li>
+          <li class="footer-list-item">
+            <a href="/partners" class:list={['footer-link', { 'w--current': isCurrent('/partners') }]} aria-current={isCurrent('/partners') ? 'page' : undefined}>For accountants</a>
+          </li>
+          <li class="footer-list-item">
+            <a href="/partners" class:list={['footer-link', { 'w--current': isCurrent('/partners') }]} aria-current={isCurrent('/partners') ? 'page' : undefined}>For partners</a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer-news">
+        <h3 class="footer-news-title">Get the cash letter</h3>
+        <p class="footer-news-text">One short email a month on treasury, spend and month-end close.</p>
+        <div class="footer-news-form w-form">
+          <form id="wf-form-Newsletter-Form" name="wf-form-Newsletter-Form" data-name="Newsletter Form" method="get" class="footer-news-field" data-wf-page-id={pageId} data-wf-element-id="2385804a-caa1-7855-b84f-25b890e0a341"><input class="footer-news-input w-input" maxlength="256" name="email" data-name="Email" aria-label="Email address" placeholder="you@company.com" type="email" id="email" required=""><input type="submit" data-wait="Please wait..." class="button is-small w-button" value="Subscribe"></form>
+          <div class="footer-news-message w-form-done">
+            <div>You&#x27;re on the list. The next cash letter lands in your inbox at the start of the month.</div>
+          </div>
+          <div class="footer-news-message w-form-fail">
+            <div>That didn&#x27;t go through. Check your email address and try again.</div>
+          </div>
+        </div>
+        <div class="footer-news-meta">
+          <div class="footer-avatars"><img src="/images/riplixo-avatar-qqtvwh.webp" loading="lazy" width="80" height="80" alt="Middle-aged man with light skin and short blonde hair wearing a gray suit, white shirt, and dark red tie, posing with arms crossed against a plain gray background." class="footer-avatar"><img src="/images/riplixo-avatar-xwfrjp.webp" loading="lazy" width="140" height="140" alt="Smiling middle-aged man with gray hair wearing a dark blazer and light blue shirt against a plain gray background." class="footer-avatar"><img src="/images/riplixo-avatar-fysza4.webp" loading="lazy" width="96" height="96" alt="Smiling man in a dark blazer leaning on a desk with a laptop in a modern office setting." class="footer-avatar"></div>
+          <div>Read by 18,000+ finance leads</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Riplixo Template. Built with Astro.</div>
+      <div class="footer-bottom-links">
+        <a href="/privacy" class:list={['footer-bottom-link', { 'w--current': isCurrent('/privacy') }]} aria-current={isCurrent('/privacy') ? 'page' : undefined}>Privacy policy</a>
+      </div>
+    </div>
+  </div>
+</footer>

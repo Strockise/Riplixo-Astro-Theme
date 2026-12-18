@@ -1,0 +1,43 @@
+---
+/** Newsroom card (newsroom grid and "More from the newsroom"). */
+import { articleUrl, formatDate, type Article } from '../../lib/strapi';
+
+interface Props {
+  article: Article;
+  /** Adds data-cat, used by the newsroom category filter. */
+  withCategory?: boolean;
+  imageWidth?: number;
+  imageHeight?: number;
+}
+
+const { article, withCategory = false, imageWidth = 1800, imageHeight = 2250 } = Astro.props;
+const url = articleUrl(article);
+---
+
+<div reveal-anim-1="" data-cat={withCategory ? article.category : undefined} role="listitem" class="newsroom-item w-dyn-item">
+  <div class="newsroom-card">
+    <a aria-label="newsroom-card-img-link" href={url} class="newsroom-card-img-link w-inline-block"><img src={article.mainImage?.url} loading="lazy" width={imageWidth} height={imageHeight} alt={article.mainImage?.alternativeText ?? ""} aria-label="newsroom-card-img" class="newsroom-card-img">
+      <div aria-label="newsroom-tag" class="newsroom-tag">{article.category}</div>
+    </a>
+    <div class="newsroom-card-text">
+      <div class="newsroom-meta">
+        <div>{formatDate(article.publishDate)}</div>
+        <div class="newsroom-meta-dot"></div>
+        <div>{article.readTime}</div>
+      </div>
+      <a aria-label="newsroom-title-link" href={url} class="newsroom-title-link w-inline-block">
+        <h3 aria-label="newsroom-card-title" class="newsroom-card-title">{article.title}</h3>
+      </a>
+      <p class="newsroom-card-excerpt">{article.summary}</p>
+      <div class="newsroom-more">
+        <div>Read article</div>
+        <div class="newsroom-more-icon">
+          <div class="newsroom-icon w-embed"><svg width="100%" height="100%" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17L17 7"></path>
+              <path d="M8.5 7H17v8.5"></path>
+            </svg></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

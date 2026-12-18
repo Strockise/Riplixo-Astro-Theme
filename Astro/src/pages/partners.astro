@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ForPartners from '../components/sections/partners/ForPartners.astro';
+import TreasuryGrid from '../components/sections/partners/TreasuryGrid.astro';
+import TreasuryFeatures from '../components/sections/partners/TreasuryFeatures.astro';
+import How from '../components/sections/partners/How.astro';
+import Apply from '../components/sections/partners/Apply.astro';
+import Cta from '../components/sections/shared/Cta.astro';
+---
+
+<BaseLayout
+  title="Partners"
+  page="partners"
+  description="Join the Riplixo partner program: accountants and fractional CFOs get one console for every client&#x27;s cash, bills and cards, plus revenue share and support."
+  mainId
+>
+  <ForPartners />
+  <TreasuryGrid />
+  <TreasuryFeatures />
+  <How />
+  <Apply />
+  <Cta />
+</BaseLayout>

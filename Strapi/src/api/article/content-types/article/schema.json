@@ -1,0 +1,26 @@
+{
+  "kind": "collectionType",
+  "collectionName": "articles",
+  "info": {
+    "singularName": "article",
+    "pluralName": "articles",
+    "displayName": "Article",
+    "description": "Newsroom articles: the newsroom page (featured card, filterable grid) and /article/[slug]."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "slug": { "type": "uid", "targetField": "title", "required": true },
+    "category": { "type": "enumeration", "enum": ["Company", "Product", "Guides"], "required": true, "default": "Company" },
+    "publishDate": { "type": "date", "required": true },
+    "readTime": { "type": "string" },
+    "summary": { "type": "text" },
+    "lede": { "type": "text" },
+    "mainImage": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "author": { "type": "relation", "relation": "manyToOne", "target": "api::author.author", "inversedBy": "articles" },
+    "body": { "type": "blocks" },
+    "featured": { "type": "boolean", "default": false }
+  }
+}

@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Error from '../components/sections/not-found/Error.astro';
+import Cta from '../components/sections/shared/Cta.astro';
+---
+
+<BaseLayout
+  title="404"
+  page="notFound"
+  description="This Riplixo page could not be found. The link may be old or the page has moved, so head back to the home page or contact our support team for a hand."
+  main={false}
+  noindex
+>
+  <Error />
+  <Cta />
+</BaseLayout>

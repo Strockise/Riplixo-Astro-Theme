@@ -1,0 +1,892 @@
+[
+  {
+    "documentId": "g5v2qtr2zlhwob75baz4hp52",
+    "title": "Riplixo raises a $60M Series B to bring treasury to every small business",
+    "slug": "riplixo-raises-60m-series-b",
+    "category": "Company",
+    "publishDate": "2026-11-12",
+    "readTime": "4 min read",
+    "summary": "Riplixo raises a $60M Series B led by Northgate Ventures to fund faster global payouts, more currencies, deeper accounting sync and a bigger support team.",
+    "lede": "Today we are announcing a $60M Series B led by Northgate Ventures, with participation from our existing investors. It is the biggest step yet toward a simple idea: every small business deserves the treasury tools big companies take for granted.",
+    "body": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "When we started Riplixo, most of the businesses we talked to kept every dollar in a checking account earning nothing. Not because they wanted to, but because moving cash around was slow, manual and risky. Two years later, more than 3,000 companies use Riplixo to keep cash working, pay bills on time and close their books faster."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "A new approach to business cash"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Big companies have treasury teams. Small ones have a founder with a spreadsheet at 11pm. We built Riplixo so a coffee roaster or an electrical contractor gets the same outcome without the headcount:"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Idle cash above your floor sweeps into short-term T-bills every morning, with same-day access."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Bills are read, coded and scheduled automatically, then paid on the due date."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Every card swipe, payout and invoice lands on one ledger, already reconciled."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "quote",
+        "children": [
+          {
+            "type": "text",
+            "text": "Treasury should not be a luxury. If you run a business, your cash should work as hard as you do, without a finance team to babysit it."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "What the funding is for"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The round lets us move faster on what customers ask for most. Over the next twelve months we will:"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "ordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Expand global payouts",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " from 42 to more than 70 countries, in local currency at the mid-market rate."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Grow support",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " so every customer reaches a human in under five minutes, any business day."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Ship deeper accounting sync",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " for multi-entity businesses and the firms that serve them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "children": [
+          {
+            "type": "text",
+            "text": ""
+          }
+        ],
+        "image": {
+          "url": "/cms/riplixo_photo_zgt6ib_6ad8635a67.webp",
+          "alternativeText": "The Riplixo team in a planning session",
+          "caption": "The product team planning the next year of launches.",
+          "width": 1400,
+          "height": 764
+        }
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The Riplixo effect on business growth"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The numbers we care about most are our customers'. On average, businesses on Riplixo save nine days on month-end and earn 11× more on idle cash than a typical savings account. Some have used that time and money to hire, open a second location or simply take a weekend off."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Thank you to every customer who took a chance on a new kind of account, and to the team who built it. We are just getting started."
+          }
+        ]
+      }
+    ],
+    "featured": true,
+    "mainImage": {
+      "url": "/cms/riplixo_photo_ust6oj_e605e46947.webp",
+      "alternativeText": "Violet light beam rising from a glowing blue podium",
+      "caption": null,
+      "width": 1800,
+      "height": 2250
+    },
+    "author": {
+      "name": "Marco Torres",
+      "role": "Co-founder and CEO",
+      "bio": "Marco started Riplixo after a decade running finance for small manufacturers. Marco writes about cash, growth and building calm companies.",
+      "photo": {
+        "url": "/cms/riplixo_avatar_f9eqjt_18f6807283.webp",
+        "alternativeText": "Marco Torres",
+        "caption": null,
+        "width": 96,
+        "height": 96
+      }
+    }
+  },
+  {
+    "documentId": "xw2kjdpxcmbes0s6i9lcemfh",
+    "title": "Auto-coding books every invoice before you open it",
+    "slug": "auto-coding-books-every-invoice",
+    "category": "Product",
+    "publishDate": "2026-10-28",
+    "readTime": "3 min read",
+    "summary": "Every bill that lands in Riplixo now arrives already coded. We read the invoice, suggest the ledger account and learn from your edits before you open it.",
+    "lede": "Starting today, every bill that lands in Riplixo arrives already coded. We read the invoice, match the vendor and suggest the ledger account before you even open it.",
+    "body": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Coding bills is one of those jobs nobody misses. It is slow, it is easy to get wrong and it piles up right when month-end is due. Auto-coding takes the first pass for you, so your team only reviews what actually needs a human."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "How auto-coding works"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "When an invoice arrives by email, upload or vendor portal, Riplixo reads it line by line and proposes a code based on the vendor, the description and your own history:"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Each line gets a suggested GL account, class and location."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Confidence is shown on every suggestion, so low-confidence lines stand out."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Approved codes sync straight to QuickBooks, Xero or NetSuite."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "quote",
+        "children": [
+          {
+            "type": "text",
+            "text": "The best part is that it learns from us. After two weeks of edits it was getting almost every bill right on the first try."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "It learns from your edits"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Change a suggestion once and Riplixo remembers it for that vendor and line type. Rules you already rely on still win, and nothing posts to your books until an approver signs off."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Auto-coding is live today on every Growth and Scale plan, with no setup required. Open Bill pay and your next invoice will already be waiting with a code."
+          }
+        ]
+      }
+    ],
+    "featured": false,
+    "mainImage": {
+      "url": "/cms/riplixo_photo_xwzgkq_a0ea692fa8.webp",
+      "alternativeText": "Glowing blue ring above a dark sphere on a pedestal",
+      "caption": null,
+      "width": 1600,
+      "height": 914
+    },
+    "author": {
+      "name": "Kenji Watanabe",
+      "role": "VP Engineering",
+      "bio": "Kenji leads the engineering teams behind bill pay and the Riplixo ledger. He writes about automation that stays out of your way.",
+      "photo": {
+        "url": "/cms/riplixo_portrait_ps668c_600x750_12aea022d5.webp",
+        "alternativeText": "Kenji Watanabe",
+        "caption": null,
+        "width": 600,
+        "height": 750
+      }
+    }
+  },
+  {
+    "documentId": "hfhavp82xg4dp1coffhtt014",
+    "title": "The 13-week cash forecast, explained for founders",
+    "slug": "13-week-cash-forecast-explained",
+    "category": "Guides",
+    "publishDate": "2026-10-09",
+    "readTime": "8 min read",
+    "summary": "A plain-English walkthrough of the 13-week cash forecast lenders expect: opening balance, receipts and disbursements, checked against reality each week.",
+    "lede": "Lenders, investors and good operators all ask for the same thing when cash gets tight: a 13-week cash forecast. Here is what it is, why it works and how to build one in an afternoon.",
+    "body": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "A 13-week forecast is a week-by-week view of the cash you expect to receive and spend over the next quarter. It is short enough to be accurate and long enough to spot a crunch before it arrives."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The three parts of the model"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Every good forecast has the same simple structure:"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "ordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Opening balance",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " for the week, taken from your real bank balance."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Receipts",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": ": customer payments you expect, based on invoices and payment terms."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Disbursements",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": ": payroll, rent, vendors, taxes and debt payments, each on its due date."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Opening balance plus receipts minus disbursements gives you the closing balance, which becomes next week's opening balance."
+          }
+        ]
+      },
+      {
+        "type": "quote",
+        "children": [
+          {
+            "type": "text",
+            "text": "A forecast is not a budget. It is a promise to yourself about where the cash will be, checked against reality every single week."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Keep it honest every week"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The model only works if you compare last week's forecast with what actually happened. Note the gaps, adjust your assumptions and roll the plan forward by a week. After a month you will know exactly which customers pay late and which costs creep up."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Riplixo builds the first draft for you from your real bills, invoices and payroll, so you start from data instead of a blank spreadsheet."
+          }
+        ]
+      }
+    ],
+    "featured": false,
+    "mainImage": {
+      "url": "/cms/riplixo_photo_zpue8n_f0096c723d.webp",
+      "alternativeText": "Indigo neon light rings on a dark stage",
+      "caption": null,
+      "width": 800,
+      "height": 1063
+    },
+    "author": {
+      "name": "Robert Hale",
+      "role": "Chief Financial Officer",
+      "bio": "Robert has run finance at three venture-backed companies before joining Riplixo. He writes practical guides for founders who never trained as accountants.",
+      "photo": {
+        "url": "/cms/riplixo_portrait_ewrfmy_600x750_c3000177b5.webp",
+        "alternativeText": "Robert Hale",
+        "caption": null,
+        "width": 600,
+        "height": 750
+      }
+    }
+  },
+  {
+    "documentId": "rl6n73fbq2m598muu1kdvjm1",
+    "title": "Global payouts now reach 42 countries in local currency",
+    "slug": "global-payouts-42-countries",
+    "category": "Product",
+    "publishDate": "2026-09-22",
+    "readTime": "3 min read",
+    "summary": "Pay suppliers and contractors abroad in local currency across 42 countries, at the mid-market rate with one flat fee, and most payments settle in a day.",
+    "lede": "Paying a supplier in Lisbon or a contractor in Toronto should be as easy as paying one down the street. With today's launch, Riplixo global payouts reach 42 countries in local currency.",
+    "body": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Until now, most small businesses paid international vendors through a bank wire with a hidden markup on the exchange rate and a fee on both ends. Payments took days and nobody could tell where the money was."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "What is new"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Send payouts in local currency to 42 countries, straight from your Riplixo balance."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Every transfer uses the mid-market rate with one flat, visible fee."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Most payments settle within one business day, with live tracking."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "quote",
+        "children": [
+          {
+            "type": "text",
+            "text": "We used to lose a few percent on every overseas invoice. Now we know the exact cost before we hit send."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Built into Bill pay"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "International bills follow the same approval rules as domestic ones. Upload the invoice, approve it and Riplixo converts and sends it on the due date, then records the payment in your ledger with the rate used."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Global payouts are available today on every plan. We will keep adding countries through next year."
+          }
+        ]
+      }
+    ],
+    "featured": false,
+    "mainImage": {
+      "url": "/cms/riplixo_photo_p3sgvz_631b54b7f1.webp",
+      "alternativeText": "Abstract blue light over a dark surface",
+      "caption": null,
+      "width": 800,
+      "height": 448
+    },
+    "author": {
+      "name": "Tobi Okafor",
+      "role": "Head of Partnerships",
+      "bio": "Tobi builds the banking and payments partnerships behind Riplixo. She writes about moving money across borders without the usual fees.",
+      "photo": {
+        "url": "/cms/riplixo_avatar_xlv1fv_e1ddf44554.webp",
+        "alternativeText": "Tobi Okafor",
+        "caption": null,
+        "width": 80,
+        "height": 80
+      }
+    }
+  },
+  {
+    "documentId": "xi7iaaqhfvay7t93w2b49zlt",
+    "title": "How much cash should a small business keep in operating?",
+    "slug": "how-much-cash-to-keep-in-operating",
+    "category": "Guides",
+    "publishDate": "2026-09-04",
+    "readTime": "6 min read",
+    "summary": "Keep too little in operating and payroll is at risk; keep too much and it sits idle. Set a simple cash floor once, review it each quarter, let the rest earn.",
+    "lede": "Keep too little cash in operating and one late customer can put payroll at risk. Keep too much and it sits idle while prices rise. The answer is a floor you set once and review every quarter.",
+    "body": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Your operating floor is the balance you never want your checking account to drop below. Everything above it can work harder somewhere else, as long as you can get it back quickly."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "A simple way to set your floor"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Start with what you must pay in a normal month, then add a buffer for the unexpected:"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "ordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Add up fixed costs",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": ": payroll, rent, software and loan payments."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Add your average monthly vendor bills",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " from the last quarter."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Add a buffer",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " of two to four weeks, more if your revenue is seasonal."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "quote",
+        "children": [
+          {
+            "type": "text",
+            "text": "The floor is not about fear. It is about knowing exactly how much cash is free to earn yield without a second thought."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Put the rest to work"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Once the floor is set, Riplixo sweeps anything above it into short-term T-bills every morning and brings it back the same day when you need it. Your floor stays safe and the rest keeps earning."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Review the number each quarter or whenever you hire, raise prices or sign a big contract."
+          }
+        ]
+      }
+    ],
+    "featured": false,
+    "mainImage": {
+      "url": "/cms/riplixo_photo_uuca8n_1dba5040c7.webp",
+      "alternativeText": "Soft blue light on a minimal dark scene",
+      "caption": null,
+      "width": 800,
+      "height": 1062
+    },
+    "author": {
+      "name": "Lucas Brandt",
+      "role": "VP Treasury",
+      "bio": "Lucas spent ten years managing corporate treasury before leading it at Riplixo. He writes about keeping cash safe and productive at the same time.",
+      "photo": {
+        "url": "/cms/riplixo_portrait_yfmfgs_600x750_4e7ef4d522.webp",
+        "alternativeText": "Lucas Brandt",
+        "caption": null,
+        "width": 600,
+        "height": 750
+      }
+    }
+  },
+  {
+    "documentId": "ltjyo6qb00kagh41wvbcejty",
+    "title": "Riplixo named a top workplace for remote teams in 2026",
+    "slug": "top-workplace-for-remote-teams-2026",
+    "category": "Company",
+    "publishDate": "2026-08-18",
+    "readTime": "2 min read",
+    "summary": "Riplixo is named a top workplace for remote teams in 2026. The team shares what makes it work: async decisions, quiet Fridays and writing things down.",
+    "lede": "Riplixo has been named one of the top workplaces for remote teams in 2026. We are proud, and a little surprised, so we asked the team what actually makes it work.",
+    "body": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We have been remote since day one, with teammates across eleven time zones. That only works if the way we communicate is designed for it, not borrowed from an office."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "What the team said"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Async first.",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Decisions live in written proposals, not in meetings nobody else attended."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Quiet Fridays.",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " No internal meetings on Fridays, so everyone gets a full day of focus."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Write things down.",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Every project has a short doc that explains the why, not just the what."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "quote",
+        "children": [
+          {
+            "type": "text",
+            "text": "I have never worked somewhere with so few meetings and so much clarity about what matters this week."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "We are hiring"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "If this sounds like your kind of team, we are hiring across engineering, support and treasury operations. Every role is remote, with a yearly team week in person."
+          }
+        ]
+      }
+    ],
+    "featured": false,
+    "mainImage": {
+      "url": "/cms/riplixo_photo_ceedek_d26feb84cb.webp",
+      "alternativeText": "Glowing violet shapes on a dark background",
+      "caption": null,
+      "width": 800,
+      "height": 1000
+    },
+    "author": {
+      "name": "Daniel Osei",
+      "role": "Co-founder and CTO",
+      "bio": "Daniel co-founded Riplixo and leads product and engineering. He writes about building calm, remote-first teams.",
+      "photo": {
+        "url": "/cms/riplixo_portrait_c6op8j_600x750_dfdb105f65.webp",
+        "alternativeText": "Daniel Osei",
+        "caption": null,
+        "width": 600,
+        "height": 750
+      }
+    }
+  }
+]

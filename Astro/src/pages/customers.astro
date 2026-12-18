@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Customers from '../components/sections/customers/Customers.astro';
+import CustomersFeatured from '../components/sections/customers/CustomersFeatured.astro';
+import TreasuryStats from '../components/sections/customers/TreasuryStats.astro';
+import Stories from '../components/sections/customers/Stories.astro';
+import TreasuryQuote from '../components/sections/customers/TreasuryQuote.astro';
+import CustomerLogos from '../components/sections/customers/CustomerLogos.astro';
+import Cta from '../components/sections/shared/Cta.astro';
+---
+
+<BaseLayout
+  title="Customers"
+  page="customers"
+  description="See how growing businesses run their money on Riplixo: real customer stories on earning yield on idle cash, paying bills on time and closing books faster."
+  mainId
+>
+  <Customers />
+  <CustomersFeatured />
+  <TreasuryStats />
+  <Stories />
+  <TreasuryQuote />
+  <CustomerLogos />
+  <Cta />
+</BaseLayout>

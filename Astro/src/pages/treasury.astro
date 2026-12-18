@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Treasury from '../components/sections/treasury/Treasury.astro';
+import TreasuryStats from '../components/sections/treasury/TreasuryStats.astro';
+import TreasuryFeatures from '../components/sections/treasury/TreasuryFeatures.astro';
+import TreasuryGrid from '../components/sections/treasury/TreasuryGrid.astro';
+import TreasuryHow from '../components/sections/treasury/TreasuryHow.astro';
+import TreasuryQuote from '../components/sections/treasury/TreasuryQuote.astro';
+import TreasuryFaq from '../components/sections/treasury/TreasuryFaq.astro';
+import TreasuryMore from '../components/sections/treasury/TreasuryMore.astro';
+import Cta from '../components/sections/shared/Cta.astro';
+---
+
+<BaseLayout
+  title="Treasury"
+  page="treasury"
+  description="Earn yield on idle business cash. Riplixo sweeps everything above your operating floor into US T-bills every morning, with same-day access and no lockups."
+  mainId
+>
+  <Treasury />
+  <TreasuryStats />
+  <TreasuryFeatures />
+  <TreasuryGrid />
+  <TreasuryHow />
+  <TreasuryQuote />
+  <TreasuryFaq />
+  <TreasuryMore />
+  <Cta />
+  <Fragment slot="after">
+    <div class="lottie-runtime" data-w-id="e47d242f-e6a0-54e2-37e4-94107a27282f" data-animation-type="lottie" data-src="/documents/home-ix-hub-rings.json" data-loop="1" data-direction="1" data-autoplay="1" data-is-ix2-target="0" data-renderer="svg" data-default-duration="0" data-duration="0" data-loading="lazy"></div>
+  </Fragment>
+</BaseLayout>

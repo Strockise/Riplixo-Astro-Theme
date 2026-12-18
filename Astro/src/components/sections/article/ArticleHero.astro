@@ -1,0 +1,34 @@
+---
+import { formatDate, type Article } from '../../../lib/strapi';
+
+interface Props {
+  article: Article;
+}
+
+const { article } = Astro.props;
+---
+
+<section aria-label="Article" class="section_treasury-hero">
+  <div class="treasury-hero-grid"></div>
+  <div page-load-1="" class="treasury-crumb">
+    <a href="/newsroom" class="treasury-crumb-link">Newsroom</a>
+    <div class="treasury-crumb-dot"></div>
+    <div>{article.category}</div>
+  </div>
+  <h1 page-load-2="" class="treasury-hero-title is-article">{article.title}</h1>
+  <div page-load-3="" class="article-meta">
+    <div class="article-who"><img src={article.author?.photo?.url} loading="lazy" width="600" height="750" alt={article.author?.name ?? ""} class="article-who-avatar">
+      <div>
+        <div class="article-who-name">{article.author?.name}</div>
+        <div class="article-who-role">{article.author?.role}</div>
+      </div>
+    </div>
+    <div class="article-sep"></div>
+    <div class="newsroom-meta">
+      <div>{formatDate(article.publishDate)}</div>
+      <div class="newsroom-meta-dot"></div>
+      <div>{article.readTime}</div>
+    </div>
+  </div>
+  <div page-load-4="" class="treasury-hero-stage is-article"><img src={article.mainImage?.url} loading="lazy" width="800" height="1000" alt={article.mainImage?.alternativeText ?? ""} class="article-stage-img"></div>
+</section>

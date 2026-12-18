@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BillPay from '../components/sections/bill-pay/BillPay.astro';
+import BillPayLogos from '../components/sections/bill-pay/BillPayLogos.astro';
+import BillPayFeatures from '../components/sections/bill-pay/BillPayFeatures.astro';
+import BillPayBlock from '../components/sections/bill-pay/BillPayBlock.astro';
+import BillPayBlock2 from '../components/sections/bill-pay/BillPayBlock2.astro';
+import BillPayBlock3 from '../components/sections/bill-pay/BillPayBlock3.astro';
+import BillPayBlock4 from '../components/sections/bill-pay/BillPayBlock4.astro';
+import BillPayBlock5 from '../components/sections/bill-pay/BillPayBlock5.astro';
+import BillPayBlock6 from '../components/sections/bill-pay/BillPayBlock6.astro';
+import Cta from '../components/sections/shared/Cta.astro';
+---
+
+<BaseLayout
+  title="Bill Pay"
+  page="billPay"
+  description="Automate accounts payable with Riplixo: invoices captured and coded, routed for approval and paid on the due date, with early-pay discounts kept automatically."
+  mainId
+>
+  <BillPay />
+  <BillPayLogos />
+  <BillPayFeatures />
+  <BillPayBlock />
+  <BillPayBlock2 />
+  <BillPayBlock3 />
+  <BillPayBlock4 />
+  <BillPayBlock5 />
+  <BillPayBlock6 />
+  <Cta />
+  <Fragment slot="after">
+    <div class="lottie-runtime" data-w-id="46f5c0e7-4f28-68ec-edd7-2c7c7cd06215" data-animation-type="lottie" data-src="/documents/home-ix-hub-rings.json" data-loop="1" data-direction="1" data-autoplay="1" data-is-ix2-target="0" data-renderer="svg" data-default-duration="0" data-duration="0" data-loading="lazy"></div>
+  </Fragment>
+</BaseLayout>

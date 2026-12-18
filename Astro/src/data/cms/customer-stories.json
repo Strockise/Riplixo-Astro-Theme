@@ -1,0 +1,1101 @@
+[
+  {
+    "documentId": "jk53bjdimdp9riqxuhbde6vq",
+    "title": "How Halvard Supply closes its books in three days instead of two weeks",
+    "slug": "halvard-supply",
+    "companyName": "Halvard Supply",
+    "cardTitle": "How Halvard Supply closes its books in three days",
+    "summary": "A 48-person wholesaler moved cash, bills and cards onto one ledger. Here is what changed for its finance team of two, and what it freed them up to do next.",
+    "industry": "Wholesale",
+    "industryDetail": "Wholesale distribution",
+    "teamSize": "48 people",
+    "location": "Portland, OR",
+    "headquarters": "Portland, Oregon",
+    "customerSince": "March 2025",
+    "highlightValue": "3 days",
+    "highlightLabel": "to close the books",
+    "body": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The challenge"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Halvard Supply ships restaurant equipment to more than 900 customers across the Pacific Northwest. Revenue was growing, but the finance team of two was stuck in spreadsheets. Payments arrived through three processors and two banks, and none of it lined up with the order system."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Month-end took close to two weeks. "
+          },
+          {
+            "type": "text",
+            "text": "Tomas Reyes",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", Operations Director, describes it as \"rebuilding the month from scratch, every month.\" Late close meant late decisions: purchasing ran on numbers that were already three weeks old."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The solution"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Halvard moved its operating account, bill pay and 30 team cards onto Riplixo in a single afternoon. From there, three things changed straight away:"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Payments match on arrival.",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Every payout is tied to its orders and fees and booked to the right account as it lands."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Bills run on rules.",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Invoices are read, coded and scheduled for the due date, with approvals routed by amount."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Cards carry their own receipts.",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Drivers text a photo of the receipt and the spend is coded before they are back in the truck."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "quote",
+        "children": [
+          {
+            "type": "text",
+            "text": "Month-end used to eat two full weeks. Riplixo matches every payment as it lands, so now we close the books in three days.\nTomas Reyes, Operations Director"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The results"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Within two months, Halvard was closing in three days. Reconciliation time dropped by 65%, and the team reached zero unmatched lines for the first time. Surplus cash above a $150k floor now sweeps into treasury each morning, earning 4.62% instead of nothing."
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "children": [
+          {
+            "type": "text",
+            "text": ""
+          }
+        ],
+        "image": {
+          "url": "/cms/riplixo_photo_zgt6ib_3b6935be92.webp",
+          "alternativeText": "Halvard leadership reviewing the monthly numbers",
+          "caption": "Monthly reviews now happen on day three, with live numbers on the screen.",
+          "width": 1400,
+          "height": 764
+        }
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Conclusion"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "With the books closed early, Halvard's leadership now plans purchasing on current numbers. The finance team spends its time on cash planning and supplier terms instead of chasing transactions, and the company has grown 30% without adding a finance hire."
+          }
+        ]
+      }
+    ],
+    "sortOrder": 1,
+    "mainImage": {
+      "url": "/cms/riplixo_photo_uw4mkv_2da9985327.webp",
+      "alternativeText": "Halvard Supply team at work",
+      "caption": null,
+      "width": 1600,
+      "height": 2124
+    },
+    "stats": [
+      {
+        "value": "3 days",
+        "label": "to close the books each month"
+      },
+      {
+        "value": "65%",
+        "label": "less time spent on reconciliation"
+      },
+      {
+        "value": "0",
+        "label": "unmatched lines at month-end"
+      }
+    ]
+  },
+  {
+    "documentId": "x1gp314t7lfdrepvlhz4iv5w",
+    "title": "How Kiln Roasting Co. turned a slow summer into $41k of treasury yield",
+    "slug": "kiln-roasting-co",
+    "companyName": "Kiln Roasting Co.",
+    "cardTitle": "Kiln Roasting Co. turned a slow summer into $41k of yield",
+    "summary": "A 22-person coffee roaster let idle cash sweep into US T-bills every morning. Here is how a quiet season became its most profitable one for interest.",
+    "industry": "Food & beverage",
+    "industryDetail": "Specialty coffee roasting",
+    "teamSize": "22 people",
+    "location": "Denver, CO",
+    "headquarters": "Denver, Colorado",
+    "customerSince": "June 2024",
+    "highlightValue": "$41k",
+    "highlightLabel": "treasury yield",
+    "body": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The challenge"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Kiln Roasting Co. sells most of its coffee between October and March. Over summer, cash from the busy season piled up in a checking account earning nothing, while founder "
+          },
+          {
+            "type": "text",
+            "text": "Owen Bratt",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " was too busy sourcing green beans to move money around by hand."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Every transfer to a savings account meant a phone call, a two-day wait and the worry that payroll might come up short."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The solution"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Kiln opened a Riplixo account and set an operating floor of $60k. Everything above it now sweeps into US T-bills each morning and comes back the same day when a bill or payroll run needs it."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Automatic sweeps.",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " No transfers to remember and no minimum lockups."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Same-day access.",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Cash returns to the operating account before payments go out."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "One view of cash.",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Operating balance, treasury and upcoming bills sit on one screen."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "quote",
+        "children": [
+          {
+            "type": "text",
+            "text": "Summer is slow for us, so cash just sat there. Riplixo swept it into treasury on its own and earned $41k we would never have seen.\nOwen Bratt, Founder"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The results"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "In its first full year, Kiln earned $41k in treasury yield at 4.62% APY, without a single manual transfer. The yield paid for a second roaster and a new wholesale rep."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Conclusion"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Kiln now treats its slow season as a source of income instead of a cash drag, and Owen spends his summers on new origins rather than spreadsheets."
+          }
+        ]
+      }
+    ],
+    "sortOrder": 2,
+    "mainImage": {
+      "url": "/cms/riplixo_photo_tnfjcv_c0fae72830.webp",
+      "alternativeText": "Kiln Roasting Co. team at work",
+      "caption": null,
+      "width": 1000,
+      "height": 753
+    },
+    "stats": [
+      {
+        "value": "$41k",
+        "label": "earned in treasury yield last year"
+      },
+      {
+        "value": "4.62%",
+        "label": "APY on idle cash"
+      },
+      {
+        "value": "0",
+        "label": "manual transfers between accounts"
+      }
+    ]
+  },
+  {
+    "documentId": "bxnx2hf1dwab24sdr3ds2zye",
+    "title": "How Northline Studio pays 140 vendors in a fraction of the time",
+    "slug": "northline-studio",
+    "companyName": "Northline Studio",
+    "cardTitle": "Northline Studio pays 140 vendors in a fraction of the time",
+    "summary": "A 35-person design agency put vendor bills, approvals and receipts on autopilot. Here is how payables went from a weekly chore to a ten-minute review.",
+    "industry": "Design agency",
+    "industryDetail": "Brand and product design",
+    "teamSize": "35 people",
+    "location": "Brooklyn, NY",
+    "headquarters": "Brooklyn, New York",
+    "customerSince": "January 2025",
+    "highlightValue": "70%",
+    "highlightLabel": "less time on payables",
+    "body": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The challenge"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Northline Studio works with a long bench of freelancers, printers and production partners. Each month brought about 140 vendor bills, arriving by email, PDF and the occasional text message."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Managing Partner "
+          },
+          {
+            "type": "text",
+            "text": "Daniel Cho",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " spent most Friday afternoons chasing approvals and typing invoice numbers into the bank portal."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The solution"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Northline forwarded its bills inbox to Riplixo and set approval rules by project and amount."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Bills read themselves.",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Riplixo captures vendor, amount, due date and project code from every invoice."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Approvals on the go.",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Project leads approve from their phone in a tap."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Paid on the due date.",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Payments go out on schedule, with receipts attached to each line."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "quote",
+        "children": [
+          {
+            "type": "text",
+            "text": "We pay 140 vendors a month. Approvals, scheduling and receipts run themselves now, and payables takes a fraction of the time.\nDaniel Cho, Managing Partner"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The results"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Time spent on payables dropped by 70%, approvals now happen twice as fast, and freelancers are paid on the day they expect."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Conclusion"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Daniel has his Fridays back, and Northline has a cleaner record of project costs to price its next proposals."
+          }
+        ]
+      }
+    ],
+    "sortOrder": 3,
+    "mainImage": {
+      "url": "/cms/riplixo_photo_fysza4_2d680ef989.webp",
+      "alternativeText": "Northline Studio team at work",
+      "caption": null,
+      "width": 1000,
+      "height": 754
+    },
+    "stats": [
+      {
+        "value": "140",
+        "label": "vendors paid every month"
+      },
+      {
+        "value": "70%",
+        "label": "less time on payables"
+      },
+      {
+        "value": "2×",
+        "label": "faster approvals"
+      }
+    ]
+  },
+  {
+    "documentId": "hviuqq7uutau6etly90j5pso",
+    "title": "How Pinecrest Electric gave 12 crews cards with limits that fit the job",
+    "slug": "pinecrest-electric",
+    "companyName": "Pinecrest Electric",
+    "cardTitle": "Pinecrest Electric gave 12 crews cards with limits that fit the job",
+    "summary": "A 60-person electrical contractor swapped shared company cards for smart cards with per-job limits. Here is how spend stayed on budget without slowing crews.",
+    "industry": "Trades",
+    "industryDetail": "Commercial electrical contracting",
+    "teamSize": "60 people",
+    "location": "Austin, TX",
+    "headquarters": "Austin, Texas",
+    "customerSince": "September 2024",
+    "highlightValue": "12 crews",
+    "highlightLabel": "on smart cards",
+    "body": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The challenge"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Pinecrest Electric runs 12 crews across commercial job sites. Supplies were bought on four shared company cards, and receipts lived in glove boxes until month-end."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The office team spent days matching charges to jobs, and overspending on a job only showed up weeks later."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The solution"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Every crew lead now carries a Riplixo smart card with a limit set for the job they are on."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Limits by job.",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Each card has a budget and merchant rules that match the project."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Receipts by text.",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Crew leads text a photo and the spend is coded to the right job."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Live budgets.",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Project managers see spend against budget as it happens."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The results"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "94% of receipts now match automatically, month-end close takes three days, and no job has gone over its materials budget since the switch."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Conclusion"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Crews buy what they need without waiting for approval, and the office finally sees job costs in real time."
+          }
+        ]
+      }
+    ],
+    "sortOrder": 4,
+    "mainImage": {
+      "url": "/cms/riplixo_photo_psrkra_4609dacdfc.webp",
+      "alternativeText": "Pinecrest Electric team at work",
+      "caption": null,
+      "width": 800,
+      "height": 1062
+    },
+    "stats": [
+      {
+        "value": "12",
+        "label": "crews on smart cards"
+      },
+      {
+        "value": "94%",
+        "label": "of receipts matched automatically"
+      },
+      {
+        "value": "3 days",
+        "label": "to close the books"
+      }
+    ]
+  },
+  {
+    "documentId": "bzwgscxrb65lk45w45viel84",
+    "title": "How Fernhill Pottery pays overseas clay suppliers with no FX markup",
+    "slug": "fernhill-pottery",
+    "companyName": "Fernhill Pottery",
+    "cardTitle": "Fernhill Pottery pays overseas clay suppliers with no FX markup",
+    "summary": "A nine-person ceramics studio buys clay and glazes from Europe and Japan. Here is how it cut foreign exchange costs and stopped waiting days for its wires.",
+    "industry": "Retail & studio",
+    "industryDetail": "Ceramics studio and retail",
+    "teamSize": "9 people",
+    "location": "Asheville, NC",
+    "headquarters": "Asheville, North Carolina",
+    "customerSince": "April 2025",
+    "highlightValue": "$9.8k",
+    "highlightLabel": "saved on FX a year",
+    "body": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The challenge"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Fernhill Pottery imports specialty clay from Germany and glazes from Japan. Its old bank added a hidden markup to every conversion and charged a fee for each international wire."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Payments took up to five days to land, which held up shipments more than once."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The solution"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Fernhill now pays overseas suppliers from Riplixo in their own currency."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Clear pricing.",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " A flat 0.25% FX fee, shown before every payment."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Fast delivery.",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Most payments arrive the same or next business day."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Saved suppliers.",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Repeat payments take seconds."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The results"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Fernhill saves about $9.8k a year on foreign exchange, and suppliers ship sooner because payments land on time."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Conclusion"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The savings now fund a second kiln, and the studio has added two new suppliers it could not afford to work with before."
+          }
+        ]
+      }
+    ],
+    "sortOrder": 5,
+    "mainImage": {
+      "url": "/cms/riplixo_photo_bjpcgy_16b1a69507.webp",
+      "alternativeText": "Fernhill Pottery founder in his studio",
+      "caption": null,
+      "width": 800,
+      "height": 1200
+    },
+    "stats": [
+      {
+        "value": "$9.8k",
+        "label": "saved on FX every year"
+      },
+      {
+        "value": "0.25%",
+        "label": "flat FX fee"
+      },
+      {
+        "value": "40+",
+        "label": "currencies available"
+      }
+    ]
+  },
+  {
+    "documentId": "giul8qu20tqx5a7wmekgvyq7",
+    "title": "How Bloomline Print gets paid twice as fast on every job",
+    "slug": "bloomline-print",
+    "companyName": "Bloomline Print",
+    "cardTitle": "Bloomline Print gets paid twice as fast on every job",
+    "summary": "A 14-person print and signage shop sends a payment link with every invoice and sees cash matched as it lands. Here is how it halved the time to get paid.",
+    "industry": "Print & signage",
+    "industryDetail": "Commercial print and signage",
+    "teamSize": "14 people",
+    "location": "Columbus, OH",
+    "headquarters": "Columbus, Ohio",
+    "customerSince": "November 2024",
+    "highlightValue": "2×",
+    "highlightLabel": "faster collections",
+    "body": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The challenge"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Bloomline Print finishes most jobs within a week, but customers took more than a month to pay. Invoices went out as PDFs, and someone had to chase every late one by phone."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The solution"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Bloomline now sends every invoice from Riplixo with a payment link and automatic reminders."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Pay in one click.",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Customers pay by card or bank transfer straight from the invoice."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Polite reminders.",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Riplixo follows up before and after the due date."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Instant matching.",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Payments are matched to invoices as they land."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The results"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Bloomline gets paid twice as fast, waits 18 fewer days on average and no longer chases invoices by hand."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Conclusion"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "With cash arriving sooner, Bloomline buys paper stock in bulk at better prices and takes on larger jobs."
+          }
+        ]
+      }
+    ],
+    "sortOrder": 6,
+    "mainImage": {
+      "url": "/cms/riplixo_photo_uvrnr2_d4c5cce546.webp",
+      "alternativeText": "Bloomline Print team at work",
+      "caption": null,
+      "width": 800,
+      "height": 603
+    },
+    "stats": [
+      {
+        "value": "2×",
+        "label": "faster collections"
+      },
+      {
+        "value": "18 days",
+        "label": "shorter wait to get paid"
+      },
+      {
+        "value": "0",
+        "label": "invoices chased by hand"
+      }
+    ]
+  }
+]

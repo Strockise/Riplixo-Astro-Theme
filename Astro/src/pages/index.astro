@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/sections/home/Hero.astro';
+import Products from '../components/sections/home/Products.astro';
+import Day from '../components/sections/home/Day.astro';
+import Global from '../components/sections/home/Global.astro';
+import Tour from '../components/sections/home/Tour.astro';
+import Statement from '../components/sections/home/Statement.astro';
+import Integrations from '../components/sections/home/Integrations.astro';
+import Security from '../components/sections/home/Security.astro';
+import Pricing from '../components/sections/home/Pricing.astro';
+import Stories from '../components/sections/home/Stories.astro';
+import News from '../components/sections/home/News.astro';
+import Customers from '../components/sections/home/Customers.astro';
+import Cta from '../components/sections/shared/Cta.astro';
+---
+
+<BaseLayout
+  page="home"
+  description="Riplixo is the operating account for growing businesses: treasury yield, automated bills and smart cards on one real-time ledger. Open an account in minutes."
+>
+  <Hero />
+  <Products />
+  <Day />
+  <Global />
+  <Tour />
+  <Statement />
+  <Integrations />
+  <Security />
+  <Pricing />
+  <Stories />
+  <News />
+  <Customers />
+  <Cta />
+  <Fragment slot="after">
+    <div class="lottie-runtime" data-w-id="2b6581e4-c973-2bec-d9d3-f922caf60456" data-animation-type="lottie" data-src="/documents/home-ix-hub-rings.json" data-loop="1" data-direction="1" data-autoplay="1" data-is-ix2-target="0" data-renderer="svg" data-default-duration="0" data-duration="0" data-loading="lazy"></div>
+  </Fragment>
+</BaseLayout>

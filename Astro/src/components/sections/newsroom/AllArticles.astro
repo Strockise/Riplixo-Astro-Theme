@@ -1,0 +1,31 @@
+---
+import ArticleCard from '../../cms/ArticleCard.astro';
+import { getArticles } from '../../../lib/strapi';
+
+const items = await getArticles();
+---
+
+<section aria-label="All articles" class="section_newsroom-list">
+  <div class="newsroom-container">
+    <div class="treasury-sec-head">
+      <div>
+        <p reveal-anim-1="" class="eyebrow is-head">All articles</p>
+        <h2 class="heading-style-2 text-gradient">Latest from the team</h2>
+      </div>
+      <div reveal-anim-2="" role="group" aria-label="Filter articles" class="newsroom-filter">
+        <div data-filter="all" role="button" tabindex="0" data-wf-target="[[[&quot;6b0556b7f1d35c54fba73b14&quot;,&quot;6c9f1585-4127-ea99-ade8-27b4a5f45d5f&quot;],[]]]" class="newsroom-filter-btn is-on">All</div>
+        <div data-filter="Company" role="button" tabindex="0" data-wf-target="[[[&quot;6b0556b7f1d35c54fba73b14&quot;,&quot;18a075f2-9290-324a-80ea-3f46b482d302&quot;],[]]]" class="newsroom-filter-btn">Company</div>
+        <div data-filter="Product" role="button" tabindex="0" data-wf-target="[[[&quot;6b0556b7f1d35c54fba73b14&quot;,&quot;8c1f44fc-4734-1560-786c-5df7059345d8&quot;],[]]]" class="newsroom-filter-btn">Product</div>
+        <div data-filter="Guides" role="button" tabindex="0" data-wf-target="[[[&quot;6b0556b7f1d35c54fba73b14&quot;,&quot;f0dea93e-726f-512e-5588-beb5055c5c51&quot;],[]]]" class="newsroom-filter-btn">Guides</div>
+      </div>
+    </div>
+    <div class="w-dyn-list">
+      <div role="list" class="newsroom-grid w-dyn-items">
+        {items.map((article) => <ArticleCard article={article} withCategory />)}
+      </div>
+      {items.length === 0 && (<div class="w-dyn-empty">
+        <div>No items found.</div>
+      </div>)}
+    </div>
+  </div>
+</section>
